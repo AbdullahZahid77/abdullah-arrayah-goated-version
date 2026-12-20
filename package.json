@@ -1,0 +1,11 @@
+{
+  "name": "fixing-arrayah",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/serve.mjs",
+    "build:pages": "node tools/build-pages.mjs",
+    "mirror": "node tools/mirror.mjs",
+    "pretty": "npx --yes prettier@3 --no-config --print-width 110 --write \"site/assets/*.js\" \"site/assets/*.css\""
+  }
+}

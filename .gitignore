@@ -1,0 +1,7 @@
+node_modules/
+dist-pages/
+preview/
+original/
+.DS_Store
+Thumbs.db
+*.log
